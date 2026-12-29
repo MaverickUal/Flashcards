@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Flashcards</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=Space+Grotesk:wght@600;700&family=JetBrains+Mono&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Flashcards</h1>
+  <p class="lead">Flip a card, then say whether you knew it. Cards you miss come back more often.</p>
+  <button type="button" id="card" aria-live="polite"></button>
+  <div class="row">
+    <button type="button" id="flip">Show answer</button>
+    <button type="button" class="primary" id="know">I knew it</button>
+    <button type="button" id="miss">Missed it</button>
+  </div>
+  <p id="stats" class="status" role="status"></p>
+  <h2 style="font-size:1.1rem">Add a card</h2>
+  <label for="q">Question</label><input id="q" maxlength="120">
+  <label for="ans">Answer</label><input id="ans" maxlength="160">
+  <div class="row"><button type="button" id="add">Add card</button><button type="button" id="del">Delete this card</button></div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
